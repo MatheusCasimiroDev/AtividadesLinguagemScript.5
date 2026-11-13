@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #000000;
+    background: #f4f7fb;
+    line-height: 1.5;
+}
+.container {
+    width: min(100% - 32px, 1100px);
+    margin: 0 auto;
+}
+
+.topo {
+    padding: 32px 0;
+    background: #f0e9fb;
+    border-bottom: 4px solid #000000;
+}
+.identificacao {
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+h1 {
+    margin: 12px 0;
+    color: #000000;
+}
+
+.painel-filtros,
+.painel-cadastro {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 24px;
+    padding: 28px;
+    margin: 32px 0;
+    background: #ffffff;
+    border: 1px solid #d8e0eb;
+    border-radius: 12px;
+}
+.painel-cadastro {
+    display: block;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    min-width: 180px;
+}
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aab8ca;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.botao {
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 6px;
+    background: #e5ebf3;
+    color: #243247;
+    cursor: pointer;
+    font: inherit;
+}
+.botao--principal {
+    background: #000000;
+    color: #ffffff;
+}
+
+.botao--secundario {
+    background: #ffffff;
+    border: 1px solid #c03f4c;
+    color: #ffbb3d;
+}
+.botao--perigo {
+    background: #fbe7e7;
+    color: #922b2b;
+}
+
+.grade-cursos {
+    display: grid;
+    grid-template-columns: 
+        repeat(auto-fit, minmax(250px, 1fr));
+    gap: 28px;
+}
+.card-curso h2 {
+    color: #8a872a;
+}
+.detalhes {
+    padding: 12px;
+    background: #f3eefc;
+    border-radius: 6px;
+}
+
+.card-curso {
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #d8e0eb;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px 
+        rgba(30, 50, 80, 0.06);
+}
+
+.mensagem {
+    padding: 12px 16px;
+    background: #f1ebfc;
+    border-radius: 8px;
+}
+.mensagem--sucesso {
+    color: #14532d;
+    background: #dcfce7;
+}
+.mensagem--erro {
+    color: #170a6e;
+    background: #fee2e2;
+}
+
+.destaque {
+    border-color: #04ff21;
+    box-shadow: 0 0 0 3px #dcccf7;
+}
+.tema-alternativo {
+    background: #fff7d6;
+}
+.oculto {
+    display: none;
+}
+.card-curso.expandido {
+    border-color: #6d3fc0;
+    background: #f7f3fd;
+}
+.rodape {
+    margin-top: 32px;
+    padding: 20px;
+    text-align: center;
+    color: #596579;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #a98be0;
+    outline-offset: 2px;
+}
+@media (max-width: 600px) {
+    .painel-filtros {
+        align-items: stretch;
+        flex-direction: column;
+    }
+    .grade-cursos {
+        grid-template-columns: 1fr;
+    }
+}
